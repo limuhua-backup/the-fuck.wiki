@@ -22,6 +22,11 @@ or
 ```bash
 sudo easy_install thefuck
 ```
+or
+
+```bash
+sudo port install thefuck
+```
 
 # Ubuntu
 
