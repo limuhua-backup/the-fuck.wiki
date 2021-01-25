@@ -25,10 +25,13 @@ Doing this with `--enable-experimental-instant-mode` requires some care, because
 This is a zsh script. To check for the login shell in bash, use `shopt -q login_shell` instead of setopt.
 ```zsh
 #!/bin/zsh
+thefuck_experimental_cache="$XDG_RUNTIME_DIR"/thefuck_experimental_cache
 THEFUCK_EXPERIMENTAL_LOCK_KLUDGE="$XDG_RUNTIME_DIR"/thefuck_experimental_lock_kludge
 experimentallyinstantlylockkludginglyverylongname () {
     printf %s " $$ " >>"$THEFUCK_EXPERIMENTAL_LOCK_KLUDGE"
-    eval "$(thefuck --enable-experimental-instant-mode --alias noop)"
+    [[ ! -f "$thefuck_experimental_cache" ]] \
+        && thefuck --enable-experimental-instant-mode --alias noop >"$thefuck_experimental_cache" \
+        && source "$thefuck_experimental_cache"
 }
 
 [[ ! -e "$THEFUCK_EXPERIMENTAL_LOCK_KLUDGE" ]] \
@@ -42,4 +45,6 @@ else
     # Delete this file on startup so it doesn't grow indefinitely.
     rm "$THEFUCK_EXPERIMENTAL_LOCK_KLUDGE"
 fi
+```
+
 ```
