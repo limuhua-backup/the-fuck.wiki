@@ -1,1 +1,0 @@
-[Cache aliases Startup](https://github.com/nvbn/thefuck/wiki/Cache-aliases-Startup)
