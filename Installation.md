@@ -33,6 +33,8 @@ sudo port install thefuck
 :exclamation: Do not use `sudo easy_install pip`, it does not work on Ubuntu.
 
 ```bash
+sudo apt install thefuck
+# or to get the newest version
 sudo apt install python3-dev python3-pip python3-setuptools
 sudo pip3 install thefuck
 ```
@@ -46,6 +48,8 @@ sudo pacman -S thefuck
 # Fedora
 
 ```bash
+sudo dnf install thefuck
+# or to get the newest version
 sudo dnf install python-pip python-devel
 sudo pip install thefuck
 ```
