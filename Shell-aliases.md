@@ -84,3 +84,11 @@ And then load it (you can add this to xonshrc for it to be loaded in every xonsh
 ```
 xontrib load thefuck
 ```
+
+# wsl
+in wsl you might also have to put `export PATH="$PATH:~/.local/bin/"` before the alias
+
+```
+export PATH="$PATH:~/.local/bin/"
+eval $(thefuck --alias fuck)
+```
