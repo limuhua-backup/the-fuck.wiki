@@ -86,7 +86,7 @@ xontrib load thefuck
 ```
 
 # wsl
-in wsl you might also have to put `export PATH="$PATH:~/.local/bin/"` before the alias
+in wsl you may also have to put `export PATH="$PATH:~/.local/bin/"` before the alias
 
 ```
 export PATH="$PATH:~/.local/bin/"
