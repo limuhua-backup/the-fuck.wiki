@@ -105,3 +105,9 @@ commander.register("fuck", function()
   os.execute("thefuck " .. hilbish.history.get(hilbish.history.size() - 1))
 end)
 ```
+
+# Nushell
+Add this alias to your `config.nu`:
+
+```nu
+alias fuck = thefuck $"(history | last 1 | get command | get 0)"
