@@ -71,7 +71,7 @@ sudo pip install thefuck
 sudo xbps-install thefuck
 ```
 
-#nixOS
+# nixOS
 - my config is made with intended file
        *configuration.nix*
 - this config is without flakes
