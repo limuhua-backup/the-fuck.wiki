@@ -70,3 +70,19 @@ sudo pip install thefuck
 ```bash
 sudo xbps-install thefuck
 ```
+
+#nixOS
+- my config is made with intended file
+       *configuration.nix*
+- this config is without flakes
+```nix
+  environment.systemPackages [
+    # ...
+    # tba
+    thefuck # app which corrects your previous console command
+    ];
+  programs.thefuck = {     
+		enable = true;     
+		alias = "fuck";        
+		};   
+```
