@@ -1,6 +1,6 @@
 # Bash
 
-Add this alias to `.bashrc` or `.bash_profile` (for OSX):
+Add this alias to `.bashrc` or `.bash_profile` (`.zshrc` for macOS):
 ```bash
 eval "$(thefuck --alias)"
 ```
