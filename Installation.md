@@ -11,8 +11,6 @@ And then install `thefuck` with `pip`:
 pip install --user thefuck
 ```
 
-> After installation, you may want to [add an alias](https://github.com/nvbn/thefuck/wiki/Shell-aliases) for `fuck`.
-
 # OS X
 
 ```bash
